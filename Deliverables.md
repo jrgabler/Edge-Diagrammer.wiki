@@ -27,6 +27,9 @@ A Deployment strategy and related deployment packaging.
 
 _Grade percentage: 10%_
 
+
+***
+
 #### Not a deliverable, but additional grade criteria
 Peer review including a self review.
 
