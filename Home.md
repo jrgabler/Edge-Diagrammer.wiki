@@ -11,6 +11,10 @@ Your team has been asked to take over a project for a programmer who has left th
 
 These goals should be achieved by using any number of the methods we discussed or will discuss in class. You need to use a version control system for all of your work, including any documents that are required. Host this on BitBucket and add me with admin rights as in the version control exercise.
 
+## Collaborators
+The collaborators for this project are
+* Anna Wesolowski [anw1667]()
+
 ## [[Deliverables]]
 
 1. [[Deliverable 1]] due by October 8, 2015
