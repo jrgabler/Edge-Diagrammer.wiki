@@ -19,8 +19,8 @@ The collaborators for this project are
 
 ## [[Deliverables]]
 
-1. [[Deliverable 1]] due by October 8, 2015
-2. [[Deliverable 2]] due by October 23, 2015
-3. [[Deliverable 3]] due by November 6, 2015
-4. [[Deliverable 4]] due by November 18, 2015
-5. [[Deliverable 5]] due by December 4, 2015
+1. [Deliverable 1](Deliverables #d1) due by October 8, 2015
+2. [Deliverable 2](Deliverables #d2) due by October 23, 2015
+3. [Deliverable 3](Deliverables #d3) due by November 6, 2015
+4. [Deliverable 4](Deliverables #d4) due by November 18, 2015
+5. [Deliverable 5](Deliverables #d5) due by December 4, 2015
