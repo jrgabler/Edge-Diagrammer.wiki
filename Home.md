@@ -15,7 +15,7 @@ These goals should be achieved by using any number of the methods we discussed o
 The collaborators for this project are
 * Julianna Gabler at [jrg4017](https://github.com/jrg4017)
 * Anna Wesolowski at [anw1667](https://github.com/anw1667)
-* Chevy Mac       at 
+* Chevy Mac       at [cjm4547](https://github.com/cjm4547)
 
 ## [[Deliverables]]
 
