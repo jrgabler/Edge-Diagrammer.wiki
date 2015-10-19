@@ -16,6 +16,7 @@ The collaborators for this project are
 * Julianna Gabler at [jrg4017](https://github.com/jrg4017)
 * Anna Wesolowski at [anw1667](https://github.com/anw1667)
 * Chevy Mac       at [cjm4547](https://github.com/cjm4547)
+* James Schuler   at [jschuler93](https://github.com/jschuler93)
 
 ## [[Deliverables]]
 
